@@ -1,0 +1,9 @@
+[submodule "lib/pico-tflmicro"]
+	path = lib/pico-tflmicro
+	url = https://github.com/StevenKnudsen/pico-tflmicro.git
+[submodule "lib/pico-microphone"]
+	path = lib/pico-microphone
+	url = https://github.com/StevenKnudsen/microphone-library-for-pico.git
+[submodule "lib/pico-sdk"]
+	path = lib/pico-sdk
+	url = https://github.com/raspberrypi/pico-sdk
